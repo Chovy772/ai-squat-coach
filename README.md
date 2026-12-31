@@ -1,0 +1,1 @@
+# ai-squat-coach
